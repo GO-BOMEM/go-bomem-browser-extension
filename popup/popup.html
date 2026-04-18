@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GO BOMEM</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <img src="../icons/icon-48.png" alt="GO BOMEM" class="logo" />
+    <div class="brand">
+      <span class="brand-go">GO</span><span class="brand-dash">-</span><span class="brand-bomem">BOMEM</span>
+    </div>
+  </header>
+
+  <main>
+    <p class="tagline">Lanza esta página como bombardeo</p>
+
+    <div class="field">
+      <label for="url">URL</label>
+      <input id="url" type="text" readonly />
+    </div>
+
+    <div class="field">
+      <label for="title">Título / contexto</label>
+      <input id="title" type="text" placeholder="Opcional" />
+    </div>
+
+    <button id="launch-btn" class="btn-primary">
+      Lanzar en GO BOMEM
+    </button>
+
+    <p id="status" class="status hidden"></p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
