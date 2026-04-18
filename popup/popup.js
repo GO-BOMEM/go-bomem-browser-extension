@@ -1,4 +1,4 @@
-const GO_BOMEM_URL = 'https://go-bomem.com';
+const GO_BOMEM_URL = 'https://dev.go-bomem.com';
 
 const urlInput = document.getElementById('url');
 const titleInput = document.getElementById('title');

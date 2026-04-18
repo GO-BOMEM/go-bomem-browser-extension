@@ -1,4 +1,4 @@
-const GO_BOMEM_URL = 'https://go-bomem.com';
+const GO_BOMEM_URL = 'https://dev.go-bomem.com';
 
 // Create context menu items on install
 chrome.runtime.onInstalled.addListener(() => {
